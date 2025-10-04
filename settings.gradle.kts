@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "FridgePal"
+rootProject.name = "Fridgepal"
 include(":app")
